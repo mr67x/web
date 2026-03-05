@@ -1,0 +1,42 @@
+<! DOCTYPE HTML>
+<HTML lang=“es”>
+<HEAD> 
+<TITLE> Video </TITLE> 
+</HEAD>
+<BODY> <br>
+    
+    </video>
+    <br> <br>
+    <button onclick="velocidad(0)" type="button"> stop </button>
+    <button onclick="velocidad(1)" type="button"> play </button>
+    <button onclick="velocidad(0.5)" type="button">x0.5</button>
+    <button onclick="velocidad (2)" type="button">x2</button>
+        
+    <button onclick="sonido(true)" type="button">sonido off</button>
+    <button onclick="sonido(false)" type="button">sonido on</button>
+    <button onclick="pantalla()" type="button">fullscreen</button>
+    <script>
+    var video=document.getElementById('ejemplo');
+        
+        function pantalla()
+        {
+            video.requestFullscreen();
+        }
+        function sonido(ff)
+        {
+            video.muted=ff;
+        }
+        function velocidad(p)
+        {
+            video.playbackRate=p;
+        }
+    </script> <br>
+        <table width=100%>
+   <TR>
+       <TD width=50% align="left"> <a href="leonKennedy.html"> Atrás </a> </TD> 
+       <TD width=50% align="right"> <a href="index.html" align=right> Página de Inicio </a> </TD> 
+            </TR> </table> <br>
+        
+         </a> <br>
+</BODY> 
+</HTML>
